@@ -1,10 +1,8 @@
+.DS_Store
 __pycache__/
 *.pyc
 *.pyo
-.DS_Store
-data/recruitment.db
-outputs/*.csv
-outputs/*.png
-.venv/
+.env
+.venv
 venv/
 *.egg-info/
