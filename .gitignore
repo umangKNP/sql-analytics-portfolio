@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+data/recruitment.db
+outputs/*.csv
+outputs/*.png
+.venv/
+venv/
+*.egg-info/
